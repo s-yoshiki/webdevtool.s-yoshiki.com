@@ -23,19 +23,21 @@ module.exports = {
 
   ],
   modules: [
-    '@nuxtjs/vuetify',
+    'vuetify-nuxt-module',
   ],
   vuetify: {
-    theme: {
-      dark: false,
-      themes: {
-        light: {
-          primary: '#1867c0',
-          secondary: '#b0bec5',
-          accent: '#8c9eff',
-          error: '#b71c1c',
+    vuetifyOptions: {
+      theme: {
+        dark: false,
+        themes: {
+          light: {
+            primary: '#1867c0',
+            secondary: '#b0bec5',
+            accent: '#8c9eff',
+            error: '#b71c1c',
+          },
         },
       },
-    }
+    },
   },
 };
